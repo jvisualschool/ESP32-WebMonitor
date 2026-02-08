@@ -8,7 +8,7 @@ from flask import Flask, render_template_string, jsonify, request
 from collections import deque
 
 # --- 설정 ---
-SERIAL_PORT = '/dev/cu.usbmodem101'
+SERIAL_PORT = '/dev/cu.usbmodem2101'
 BAUD_RATE = 115200
 MAX_BUFFER_LINES = 1000  
 
